@@ -1,28 +1,28 @@
 <div align="center">
 
-# Olá! Eu sou Iago Vinycius 👋
+# Iago Vinycius
 
-### Desenvolvedor em formação | Tecnologia e desenvolvimento de software
+**Desenvolvedor em formação | Front-end e desenvolvimento mobile**
 
-Explorando ideias, aprendendo novas tecnologias e transformando conhecimento em projetos.
+Construindo projetos, aprendendo na prática e evoluindo um commit de cada vez.
 
-[![GitHub](https://img.shields.io/badge/GitHub-IagoVinycius-181717?style=for-the-badge&logo=github)](https://github.com/IagoVinycius)
+[![GitHub](https://img.shields.io/badge/GitHub-IagoVinycius-181717?style=flat-square&logo=github)](https://github.com/IagoVinycius)
+![Profile Views](https://komarev.com/ghpvc/?username=IagoVinycius&style=flat-square&color=blue)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👋 Sobre mim
 
-Sou estudante e desenvolvedor em formação, interessado em desenvolvimento de aplicações web e mobile. Utilizo projetos acadêmicos e pessoais para praticar programação, aprender ferramentas e evoluir na construção de soluções.
+Sou estudante e desenvolvedor em formação, interessado em criar aplicações web e mobile. Gosto de transformar o que estudo em projetos práticos, explorar novas ferramentas e desenvolver soluções cada vez melhores.
 
-- 💻 Projetos práticos com **React** e **React Native**.
-- 📱 Projeto mobile com temática de saúde.
-- 🧭 Aplicação web relacionada ao turismo.
-- 🧠 Estudos de programação e **Programação Orientada a Objetos**.
-- 🚀 Sempre buscando aprender e aprimorar minhas habilidades.
+- 🌐 Desenvolvimento de interfaces e aplicações web.
+- 📱 Estudos e projetos com desenvolvimento mobile.
+- 🧩 Prática de lógica de programação e orientação a objetos.
+- 🚀 Em constante aprendizado e evolução.
 
-## 🛠️ Tecnologias e ferramentas
+## 🧰 Tecnologias e ferramentas
 
 <div align="center">
 
@@ -31,6 +31,7 @@ Sou estudante e desenvolvedor em formação, interessado em desenvolvimento de a
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -38,43 +39,35 @@ Sou estudante e desenvolvedor em formação, interessado em desenvolvimento de a
 
 ## 🚀 Projetos em destaque
 
-### 🧭 Projeto Turistando
-Aplicação web desenvolvida com React, com ferramentas do ecossistema para interface, navegação e requisições HTTP.
+### 🧭 [Projeto Turistando](https://github.com/IagoVinycius/ProjetoTuristando-PW)
+Aplicação web com foco em turismo, desenvolvida com React e ferramentas do ecossistema front-end.
 
-**Tecnologias:** React, React Router DOM, Bootstrap e Axios.
+**Stack:** React · React Router DOM · Bootstrap · React Bootstrap · Axios
 
-[Ver repositório](https://github.com/IagoVinycius/ProjetoTuristando-PW)
+### 🩺 [Saúde em Foco](https://github.com/IagoVinycius/ProjetoPI_APP_ReactNative)
+Projeto Integrador acadêmico com temática de saúde e proposta de aplicação mobile.
 
-### 🩺 Saúde em Foco
-Projeto Integrador com temática voltada à saúde e proposta de aplicação mobile.
+**Tecnologias associadas:** React Native · Node.js
 
-**Tecnologias informadas:** React Native e Node.js.
+### 📚 [Estudos de Programação Orientada a Objetos](https://github.com/IagoVinycius/SENAC-POOMA-1142538135-iago)
+Repositório de atividades e exercícios realizados durante os estudos de Programação Orientada a Objetos no Senac.
 
-[Ver repositório](https://github.com/IagoVinycius/ProjetoPI_APP_ReactNative)
-
-### 📚 Programação Orientada a Objetos
-Repositório de atividades e estudos realizados durante a disciplina de Programação Orientada a Objetos.
-
-[Ver repositório](https://github.com/IagoVinycius/SENAC-POOMA-1142538135-iago)
-
-## 📊 Meu GitHub
+## 📊 Atividade no GitHub
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IagoVinycius&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IagoVinycius&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IagoVinycius&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
-## 📫 Contato
+## 📫 Vamos nos conectar?
 
-- **GitHub:** [@IagoVinycius](https://github.com/IagoVinycius)
+- GitHub: [@IagoVinycius](https://github.com/IagoVinycius)
 
 ---
 
 <div align="center">
-
-⭐ Obrigado por visitar meu perfil!
-
+  <sub>Obrigado pela visita! Fique à vontade para explorar meus repositórios. ✨</sub>
 </div>
